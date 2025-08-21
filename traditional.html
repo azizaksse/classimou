@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأزياء التراثية - Classimo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cairo:wght@300;400;600;700&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="crown-logo.png.jpg" alt="Classimo Logo" class="logo-img" data-tooltip="Classimo">
+                <div class="logo-tooltip">Classimo</div>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">من نحن</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#services" class="nav-link">خدماتنا</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#pricing" class="nav-link">الأسعار</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#gallery" class="nav-link">المعرض</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">اتصل بنا</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>الأزياء التراثية</h1>
+            <p>تشكيلة فريدة من الأزياء التراثية الأصيلة للمناسبات التراثية والثقافية</p>
+            <nav class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span>/</span>
+                <a href="index.html#gallery">المعرض</a>
+                <span>/</span>
+                <span>الأزياء التراثية</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Traditional Costumes -->
+    <section class="suits-catalog">
+        <div class="container">
+            <div class="section-header">
+                <h2>مجموعة الأزياء التراثية</h2>
+                <p>احتفل بالتراث الأصيل مع مجموعتنا المميزة</p>
+            </div>
+            
+            <div class="suits-grid">
+                <div class="suit-card featured">
+                    <div class="featured-badge">متوفر</div>
+                    <div class="suit-image-container">
+                        <img src="الأزياء التراثية/traditional suits.jpg" alt="أزياء تراثية أصيلة" class="suit-img">
+                        <div class="suit-overlay">
+                            <button class="view-btn" onclick="openLightbox('الأزياء التراثية/traditional suits.jpg', 'أزياء تراثية أصيلة')">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>أزياء تراثية أصيلة</h3>
+                        <p>مجموعة من أجمل الأزياء التراثية الجزائرية الأصيلة</p>
+                        <div class="suit-price">2200 دج / يوم</div>
+                        <a href="index.html#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <div class="placeholder-image traditional-placeholder">
+                            <i class="fas fa-star"></i>
+                            <p>قميص تقليدي أصيل</p>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>قميص تقليدي أصيل</h3>
+                        <p>قميص تراثي مطرز بدقة للمناسبات التراثية</p>
+                        <div class="suit-price">1800 دج / يوم</div>
+                        <a href="index.html#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <div class="placeholder-image traditional-placeholder">
+                            <i class="fas fa-crown"></i>
+                            <p>زي شعبي مميز</p>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>زي شعبي مميز</h3>
+                        <p>تصميم تراثي فاخر للاحتفالات الشعبية</p>
+                        <div class="suit-price">2200 دج / يوم</div>
+                        <a href="index.html#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <div class="placeholder-image traditional-placeholder">
+                            <i class="fas fa-leaf"></i>
+                            <p>ملابس تراثية راقية</p>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>ملابس تراثية راقية</h3>
+                        <p>قطع تراثية أصيلة للمناسبات الخاصة</p>
+                        <div class="suit-price">2000 دج / يوم</div>
+                        <a href="index.html#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <div class="placeholder-image traditional-placeholder">
+                            <i class="fas fa-gem"></i>
+                            <p>أزياء تراثية فاخرة</p>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>أزياء تراثية فاخرة</h3>
+                        <p>مجموعة راقية من الأزياء التراثية المطرزة</p>
+                        <div class="suit-price">2500 دج / يوم</div>
+                        <a href="index.html#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <div class="placeholder-image traditional-placeholder">
+                            <i class="fas fa-magic"></i>
+                            <p>قطع تراثية خاصة</p>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>قطع تراثية خاصة</h3>
+                        <p>تصاميم حصرية للمناسبات التراثية المميزة</p>
+                        <div class="suit-price">2800 دج / يوم</div>
+                        <a href="index.html#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coming-soon">
+                <div class="coming-soon-content">
+                    <h3>قريباً - المزيد من التصاميم</h3>
+                    <p>نعمل على إضافة المزيد من الأزياء التراثية الأصيلة لمجموعتنا</p>
+                    <a href="index.html#contact" class="btn btn-secondary">تواصل معنا للاستفسار</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">احجز زيك التراثي</h2>
+                <p class="section-subtitle">تواصل معنا لحجز أي من الأزياء التراثية</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>الهاتف</h4>
+                            <p>+213 0795443714</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>ganiislam452@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>العنوان</h4>
+                            <p>VQQF+H2 Sidi Aissa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Chat Button -->
+    <div class="whatsapp-chat">
+        <a href="https://wa.me/2130795443714?text=مرحبا، أريد حجز زي تراثي من Classimo" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span>احجز عبر واتساب</span>
+        </a>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Lightbox functionality
+        function openLightbox(imageSrc, title) {
+            document.getElementById('lightbox').style.display = 'flex';
+            document.getElementById('lightbox-image').src = imageSrc;
+            document.getElementById('lightbox-title').textContent = title;
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close lightbox on background click
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>

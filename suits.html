@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البدلات الرجالية - Classimo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cairo:wght@300;400;600;700&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="crown-logo.png.jpg" alt="Classimo Logo" class="logo-img" data-tooltip="Classimo">
+                <div class="logo-tooltip">Classimo</div>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">من نحن</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#services" class="nav-link">خدماتنا</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#pricing" class="nav-link">الأسعار</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#gallery" class="nav-link">المعرض</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">اتصل بنا</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>البدلات الرجالية</h1>
+            <p>مجموعة متميزة من أفخم البدلات الرجالية للمناسبات الخاصة</p>
+            <nav class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span>/</span>
+                <a href="index.html#gallery">المعرض</a>
+                <span>/</span>
+                <span>البدلات الرجالية</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Suits Gallery -->
+    <section class="suits-catalog">
+        <div class="container">
+            <div class="section-header">
+                <h2>مجموعة البدلات الرجالية</h2>
+                <p>اختر من مجموعتنا الواسعة من البدلات الفاخرة</p>
+            </div>
+            
+            <div class="suits-grid">
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <img src="suits/suit1.jpg" alt="بدلة رجالية فاخرة 1" class="suit-img">
+                        <div class="suit-overlay">
+                            <button class="view-btn" onclick="openLightbox('suits/suit1.jpg', 'بدلة رجالية كلاسيكية')">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>بدلة رجالية كلاسيكية</h3>
+                        <p>بدلة أنيقة مناسبة لجميع المناسبات الرسمية</p>
+                        <div class="suit-price">2000 دج / يوم</div>
+                        <a href="#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <img src="suits/suit2.jpg" alt="بدلة رجالية فاخرة 2" class="suit-img">
+                        <div class="suit-overlay">
+                            <button class="view-btn" onclick="openLightbox('suits/suit2.jpg', 'بدلة زفاف فاخرة')">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>بدلة زفاف فاخرة</h3>
+                        <p>بدلة خاصة لحفلات الزفاف والمناسبات المهمة</p>
+                        <div class="suit-price">3000 دج / يوم</div>
+                        <a href="#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <img src="suits/suit3 .jpg" alt="بدلة رجالية فاخرة 3" class="suit-img">
+                        <div class="suit-overlay">
+                            <button class="view-btn" onclick="openLightbox('suits/suit3 .jpg', 'بدلة سهرة أنيقة')">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>بدلة سهرة أنيقة</h3>
+                        <p>مثالية للسهرات والحفلات الراقية</p>
+                        <div class="suit-price">2500 دج / يوم</div>
+                        <a href="#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <img src="suits/suit4 .jpg" alt="بدلة رجالية فاخرة 4" class="suit-img">
+                        <div class="suit-overlay">
+                            <button class="view-btn" onclick="openLightbox('suits/suit4 .jpg', 'بدلة رسمية راقية')">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>بدلة رسمية راقية</h3>
+                        <p>للمناسبات الرسمية والاجتماعات المهمة</p>
+                        <div class="suit-price">2200 دج / يوم</div>
+                        <a href="#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <img src="suits/suit5.jpg" alt="بدلة رجالية فاخرة 5" class="suit-img">
+                        <div class="suit-overlay">
+                            <button class="view-btn" onclick="openLightbox('suits/suit5.jpg', 'بدلة عصرية متميزة')">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>بدلة عصرية متميزة</h3>
+                        <p>تصميم عصري يجمع بين الأناقة والحداثة</p>
+                        <div class="suit-price">2300 دج / يوم</div>
+                        <a href="#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <img src="suits/suit6.jpg" alt="بدلة رجالية فاخرة 6" class="suit-img">
+                        <div class="suit-overlay">
+                            <button class="view-btn" onclick="openLightbox('suits/suit6.jpg', 'بدلة خاصة للمناسبات')">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>بدلة خاصة للمناسبات</h3>
+                        <p>تصميم فريد للمناسبات الاستثنائية</p>
+                        <div class="suit-price">2800 دج / يوم</div>
+                        <a href="#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+
+                <div class="suit-card">
+                    <div class="suit-image-container">
+                        <img src="suits/suit7 .jpg" alt="بدلة رجالية فاخرة 7" class="suit-img">
+                        <div class="suit-overlay">
+                            <button class="view-btn" onclick="openLightbox('suits/suit7 .jpg', 'بدلة فاخرة مميزة')">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="suit-info">
+                        <h3>بدلة فاخرة مميزة</h3>
+                        <p>الخيار الأمثل للرجل الأنيق والمتميز</p>
+                        <div class="suit-price">3200 دج / يوم</div>
+                        <a href="#contact" class="btn btn-primary">احجز الآن</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">احجز بدلتك المفضلة</h2>
+                <p class="section-subtitle">تواصل معنا لحجز أي من البدلات المعروضة</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>الهاتف</h4>
+                            <p>+213 0795443714</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>ganiislam452@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>العنوان</h4>
+                            <p>VQQF+H2 Sidi Aissa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Chat Button -->
+    <div class="whatsapp-chat">
+        <a href="https://wa.me/2130795443714?text=مرحبا، أريد حجز بدلة رجالية من Classimo" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span>احجز عبر واتساب</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Lightbox functionality
+        function openLightbox(imageSrc, title) {
+            document.getElementById('lightbox').style.display = 'flex';
+            document.getElementById('lightbox-image').src = imageSrc;
+            document.getElementById('lightbox-title').textContent = title;
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close lightbox on background click
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
