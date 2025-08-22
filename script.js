@@ -1,3 +1,16 @@
+// Mobile Loading Screen
+window.addEventListener('load', () => {
+    const loadingScreen = document.getElementById('loadingScreen');
+    if (loadingScreen) {
+        setTimeout(() => {
+            loadingScreen.classList.add('hidden');
+            setTimeout(() => {
+                loadingScreen.style.display = 'none';
+            }, 500);
+        }, 1000);
+    }
+});
+
 // Mobile Navigation Toggle
 const hamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.nav-menu');
@@ -12,6 +25,23 @@ document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', 
     hamburger.classList.remove('active');
     navMenu.classList.remove('active');
 }));
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', (e) => {
+    if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+    }
+});
+
+// Prevent body scroll when mobile menu is open
+hamburger.addEventListener('click', () => {
+    if (navMenu.classList.contains('active')) {
+        document.body.style.overflow = 'hidden';
+    } else {
+        document.body.style.overflow = '';
+    }
+});
 
 // Smooth scrolling for navigation links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -98,6 +128,43 @@ document.querySelectorAll('.gallery-item').forEach(item => {
         const costumeName = this.querySelector('span').textContent;
         alert(`اكتشف المزيد عن: ${costumeName}\nاتصل بنا للحصول على تفاصيل أكثر!`);
     });
+});
+
+// Mobile Touch Improvements
+let touchStartX = 0;
+let touchEndX = 0;
+
+// Swipe to close mobile menu
+document.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+});
+
+document.addEventListener('touchend', (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    handleSwipe();
+});
+
+function handleSwipe() {
+    const swipeThreshold = 50;
+    const diff = touchStartX - touchEndX;
+    
+    if (Math.abs(diff) > swipeThreshold) {
+        if (diff > 0 && navMenu.classList.contains('active')) {
+            // Swipe left - close menu
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    }
+}
+
+// Mobile orientation change handling
+window.addEventListener('orientationchange', () => {
+    setTimeout(() => {
+        if (navMenu.classList.contains('active')) {
+            navMenu.style.left = '0';
+        }
+    }, 100);
 });
 
 // Service card hover effects
@@ -426,4 +493,75 @@ document.addEventListener('DOMContentLoaded', () => {
             startAutoSlide();
         }
     }
+});
+
+// Night Mode Toggle Functionality
+document.addEventListener('DOMContentLoaded', () => {
+    const nightModeToggle = document.getElementById('nightModeToggle');
+    const body = document.documentElement;
+    
+    if (!nightModeToggle) return;
+    
+    // Check for saved night mode preference
+    const savedMode = localStorage.getItem('nightMode');
+    if (savedMode === 'enabled') {
+        body.classList.add('night-mode');
+        nightModeToggle.classList.add('active');
+        updateToggleIcon(true);
+    }
+    
+    // Night mode toggle event listener
+    nightModeToggle.addEventListener('click', () => {
+        const isNightMode = body.classList.contains('night-mode');
+        
+        if (isNightMode) {
+            // Switch to normal mode
+            body.classList.remove('night-mode');
+            nightModeToggle.classList.remove('active');
+            localStorage.setItem('nightMode', 'disabled');
+            updateToggleIcon(false);
+        } else {
+            // Switch to night mode
+            body.classList.add('night-mode');
+            nightModeToggle.classList.add('active');
+            localStorage.setItem('nightMode', 'enabled');
+            updateToggleIcon(true);
+        }
+        
+        // Add a subtle animation to indicate the change
+        body.style.transition = 'all 0.3s ease';
+        setTimeout(() => {
+            body.style.transition = '';
+        }, 300);
+    });
+    
+    // Update toggle icon based on mode
+    function updateToggleIcon(isNightMode) {
+        const icon = nightModeToggle.querySelector('i');
+        if (icon) {
+            if (isNightMode) {
+                icon.className = 'fas fa-sun';
+                nightModeToggle.title = 'وضع نهاري';
+            } else {
+                icon.className = 'fas fa-moon';
+                nightModeToggle.title = 'وضع ليلي';
+            }
+        }
+    }
+    
+    // Auto night mode based on time (optional feature)
+    function autoNightMode() {
+        const hour = new Date().getHours();
+        const isNightTime = hour >= 20 || hour <= 6;
+        
+        // Only auto-enable if user hasn't manually set a preference
+        if (!localStorage.getItem('nightMode') && isNightTime) {
+            body.classList.add('night-mode');
+            nightModeToggle.classList.add('active');
+            updateToggleIcon(true);
+        }
+    }
+    
+    // Uncomment the line below to enable auto night mode
+    // autoNightMode();
 });

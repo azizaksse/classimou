@@ -2,7 +2,12 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, shrink-to-fit=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta name="msapplication-navbutton-color" content="#1a1a1a">
     <title>البدلات الرجالية الفاخرة - Classimo كراء و بيع كوستيم الأفراح</title>
     <meta name="description" content="اكتشف مجموعتنا الرائعة من البدلات الرجالية الفاخرة للإيجار والبيع في Classimo. بدلات أنيقة لجميع المناسبات بأسعار مناسبة في سيدي عيسى.">
     <link rel="stylesheet" href="style.css">
@@ -10,11 +15,16 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Mobile Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-spinner"></div>
+    </div>
+    
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <img src="crown-logo.png.jpg" alt="Classimo Logo" class="logo-img" data-tooltip="Classimo">
+                <img src="/images/logos/crown-logo.png.jpg" alt="Classimo Logo" class="logo-img" data-tooltip="Classimo">
                 <div class="logo-tooltip">Classimo</div>
             </div>
             <ul class="nav-menu">
@@ -33,6 +43,11 @@
                 <li class="nav-item">
                     <a href="index.html#contact" class="nav-link">اتصل بنا</a>
                 </li>
+                <li class="nav-item">
+                    <button id="nightModeToggle" class="night-mode-btn" title="وضع ليلي">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
             </ul>
             <div class="hamburger">
                 <span class="bar"></span>
@@ -45,7 +60,7 @@
     <!-- Hero Section -->
     <section class="landing-hero">
         <div class="hero-background">
-            <img src="tuxedo.jpg" alt="البدلات الرجالية الفاخرة" class="hero-bg-img">
+            <img src="/images/logos/tuxedo.jpg" alt="البدلات الرجالية الفاخرة" class="hero-bg-img">
             <div class="hero-overlay"></div>
         </div>
         <div class="container">
@@ -156,7 +171,7 @@
             <div class="gallery-grid">
                 <div class="gallery-item">
                     <div class="gallery-image">
-                        <img src="suits/suit1.jpg" alt="بدلة رجالية كلاسيكية" onclick="openLightbox('suits/suit1.jpg', 'بدلة رجالية كلاسيكية')">
+                        <img src="/images/suits/suit1.jpg" alt="بدلة رجالية كلاسيكية" onclick="openLightbox('/images/suits/suit1.jpg', 'بدلة رجالية كلاسيكية')">
                         <div class="gallery-overlay">
                             <i class="fas fa-search-plus"></i>
                         </div>
@@ -169,7 +184,7 @@
                 
                 <div class="gallery-item">
                     <div class="gallery-image">
-                        <img src="suits/suit2.jpg" alt="بدلة زفاف فاخرة" onclick="openLightbox('suits/suit2.jpg', 'بدلة زفاف فاخرة')">
+                        <img src="/images/suits/suit2.jpg" alt="بدلة زفاف فاخرة" onclick="openLightbox('/images/suits/suit2.jpg', 'بدلة زفاف فاخرة')">
                         <div class="gallery-overlay">
                             <i class="fas fa-search-plus"></i>
                         </div>
@@ -182,7 +197,7 @@
                 
                 <div class="gallery-item">
                     <div class="gallery-image">
-                        <img src="suits/suit3 .jpg" alt="بدلة سهرة أنيقة" onclick="openLightbox('suits/suit3 .jpg', 'بدلة سهرة أنيقة')">
+                        <img src="/images/suits/suit3 .jpg" alt="بدلة سهرة أنيقة" onclick="openLightbox('/images/suits/suit3 .jpg', 'بدلة سهرة أنيقة')">
                         <div class="gallery-overlay">
                             <i class="fas fa-search-plus"></i>
                         </div>
@@ -195,7 +210,7 @@
                 
                 <div class="gallery-item">
                     <div class="gallery-image">
-                        <img src="suits/suit4 .jpg" alt="بدلة رسمية راقية" onclick="openLightbox('suits/suit4 .jpg', 'بدلة رسمية راقية')">
+                        <img src="/images/suits/suit4 .jpg" alt="بدلة رسمية راقية" onclick="openLightbox('/images/suits/suit4 .jpg', 'بدلة رسمية راقية')">
                         <div class="gallery-overlay">
                             <i class="fas fa-search-plus"></i>
                         </div>
@@ -208,7 +223,7 @@
                 
                 <div class="gallery-item">
                     <div class="gallery-image">
-                        <img src="suits/suit5.jpg" alt="بدلة عصرية متميزة" onclick="openLightbox('suits/suit5.jpg', 'بدلة عصرية متميزة')">
+                        <img src="/images/suits/suit5.jpg" alt="بدلة عصرية متميزة" onclick="openLightbox('/images/suits/suit5.jpg', 'بدلة عصرية متميزة')">
                         <div class="gallery-overlay">
                             <i class="fas fa-search-plus"></i>
                         </div>
@@ -221,7 +236,7 @@
                 
                 <div class="gallery-item">
                     <div class="gallery-image">
-                        <img src="suits/suit6.jpg" alt="بدلة خاصة للمناسبات" onclick="openLightbox('suits/suit6.jpg', 'بدلة خاصة للمناسبات')">
+                        <img src="/images/suits/suit6.jpg" alt="بدلة خاصة للمناسبات" onclick="openLightbox('/images/suits/suit6.jpg', 'بدلة خاصة للمناسبات')">
                         <div class="gallery-overlay">
                             <i class="fas fa-search-plus"></i>
                         </div>
@@ -234,7 +249,7 @@
                 
                 <div class="gallery-item">
                     <div class="gallery-image">
-                        <img src="suits/suit7 .jpg" alt="بدلة فاخرة مميزة" onclick="openLightbox('suits/suit7 .jpg', 'بدلة فاخرة مميزة')">
+                        <img src="/images/suits/suit7 .jpg" alt="بدلة فاخرة مميزة" onclick="openLightbox('/images/suits/suit7 .jpg', 'بدلة فاخرة مميزة')">
                         <div class="gallery-overlay">
                             <i class="fas fa-search-plus"></i>
                         </div>
@@ -352,6 +367,19 @@
 
     <script src="script.js"></script>
     <script>
+        // Mobile Loading Screen
+        window.addEventListener('load', () => {
+            const loadingScreen = document.getElementById('loadingScreen');
+            if (loadingScreen) {
+                setTimeout(() => {
+                    loadingScreen.classList.add('hidden');
+                    setTimeout(() => {
+                        loadingScreen.style.display = 'none';
+                    }, 500);
+                }, 1000);
+            }
+        });
+
         // Lightbox functionality
         function openLightbox(imageSrc, title) {
             document.getElementById('lightbox').style.display = 'flex';

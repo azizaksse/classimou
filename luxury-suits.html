@@ -30,6 +30,11 @@
                 <li class="nav-item">
                     <a href="index.html#contact" class="nav-link">اتصل بنا</a>
                 </li>
+                <li class="nav-item">
+                    <button id="nightModeToggle" class="night-mode-btn" title="وضع ليلي">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
             </ul>
             <div class="hamburger">
                 <span class="bar"></span>
@@ -582,6 +587,50 @@
                 closeModal('sizeGuideModal');
             }
         });
+
+        // Night Mode Toggle (same as main script)
+        const nightModeToggle = document.getElementById('nightModeToggle');
+        const body = document.documentElement;
+        
+        if (nightModeToggle) {
+            // Check for saved night mode preference
+            const savedMode = localStorage.getItem('nightMode');
+            if (savedMode === 'enabled') {
+                body.classList.add('night-mode');
+                nightModeToggle.classList.add('active');
+                updateToggleIcon(true);
+            }
+            
+            // Night mode toggle event listener
+            nightModeToggle.addEventListener('click', () => {
+                const isNightMode = body.classList.contains('night-mode');
+                
+                if (isNightMode) {
+                    body.classList.remove('night-mode');
+                    nightModeToggle.classList.remove('active');
+                    localStorage.setItem('nightMode', 'disabled');
+                    updateToggleIcon(false);
+                } else {
+                    body.classList.add('night-mode');
+                    nightModeToggle.classList.add('active');
+                    localStorage.setItem('nightMode', 'enabled');
+                    updateToggleIcon(true);
+                }
+            });
+            
+            function updateToggleIcon(isNightMode) {
+                const icon = nightModeToggle.querySelector('i');
+                if (icon) {
+                    if (isNightMode) {
+                        icon.className = 'fas fa-sun';
+                        nightModeToggle.title = 'وضع نهاري';
+                    } else {
+                        icon.className = 'fas fa-moon';
+                        nightModeToggle.title = 'وضع ليلي';
+                    }
+                }
+            }
+        }
     </script>
 </body>
 </html>

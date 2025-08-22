@@ -2,7 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const PORT = 8001;
+const PORT = 8002;
 
 const mimeTypes = {
     '.html': 'text/html',
@@ -17,8 +17,20 @@ const mimeTypes = {
 };
 
 const server = http.createServer((req, res) => {
-    let filePath = req.url === '/' ? '/index.html' : req.url;
-    filePath = path.join(__dirname, filePath);
+    let filePath;
+    
+    // Handle root path
+    if (req.url === '/') {
+        filePath = path.join(__dirname, 'index.html');
+    }
+    // Handle image requests from public folder
+    else if (req.url.startsWith('/images/')) {
+        filePath = path.join(__dirname, 'public', req.url);
+    }
+    // Handle other static files
+    else {
+        filePath = path.join(__dirname, req.url);
+    }
     
     const ext = path.extname(filePath);
     const contentType = mimeTypes[ext] || 'text/plain';

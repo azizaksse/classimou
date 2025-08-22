@@ -311,3 +311,5 @@ classimou/
 ---
 
 *This documentation serves as a complete guide for maintaining and deploying the Classimo website. All files are production-ready and optimized for the Algerian market.*
+
+
